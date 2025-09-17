@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "name": "test.txt",
+      "url": "https://raw.githubusercontent.com/EmersonBrisa/launcher-actualizador/main/test.txt"
+    }
+  ]
+}
